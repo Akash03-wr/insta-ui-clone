@@ -1,0 +1,242 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Ajay",
+        "profile_pic": "../src/assets/profile 1.jpg"
+      },
+      "image": "../src/assets/sunsett.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Kathiresh",
+        "profile_pic": "../src/assets/profile 2.jpg"
+      },
+      "image": "../src/assets/coding.webp",
+      "caption": "Morning coffee and coding ☕💻 #ReactJS",
+      "likes": 85,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Best way to start the day!"
+        },
+        {
+          "user": "priya_k",
+          "comment": "Which project are you building?"
+        }
+      ],
+      "timestamp": "2025-02-12T09:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Vishnu",
+        "profile_pic": "../src/assets/profile 3.jpg"
+      },
+      "image": "../src/assets/hill.jpg",
+      "caption": "Weekend getaway to the hills ⛰️ #Travel",
+      "likes": 210,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Looks so peaceful!"
+        },
+        {
+          "user": "john_doe",
+          "comment": "Take me next time 😂"
+        }
+      ],
+      "timestamp": "2025-02-13T18:45:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "Akash",
+    "profile_pic": "./src/assets/DB.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "john",
+      "profile_pic": "../src/assets/profile 1.jpg"
+    },
+    {
+      "id": "102",
+      "username": "alice",
+      "profile_pic": "../src/assets/profile 2.jpg"
+    },
+    {
+      "id": "103",
+      "username": "Antony",
+      "profile_pic": "../src/assets/profile 3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "Dase",
+      "profile_pic": "../src/assets/profile 1.jpg"
+    },
+    {
+      "id": "105",
+      "username": "Ashok",
+      "profile_pic": "../src/assets/story 1.jpg"
+    },
+    {
+      "id": "106",
+      "username": "Vikram",
+      "profile_pic": "../src/assets/profile 2.jpg"
+    },
+    {
+      "id": "107",
+      "username": "Kamal",
+      "profile_pic": "../src/assets/profile 1.jpg"
+    },
+    {
+      "id": "108",
+      "username": "Jeeva",
+      "profile_pic": "../src/assets/profile 2.jpg"
+    },
+    {
+      "id": "109",
+      "username": "Surya",
+      "profile_pic": "../src/assets/profile 3.jpg"
+    },
+    {
+      "id": "110",
+      "username": "Ajith",
+      "profile_pic": "../src/assets/story 1.jpg"
+    },
+    {
+      "id": "111",
+      "username": "Vijay",
+      "profile_pic": "../src/assets/story 2.png"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Joseph_kurvila",
+        "profile_pic": "../src/assets/story 1.jpg"
+      },
+      "image": "../src/assets/hill.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Kavi",
+        "profile_pic": "../src/assets/story 2.png"
+      },
+      "image": "../src/assets/coding.webp"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Jegan",
+        "profile_pic": "../src/assets/story 3.jpg"
+      },
+      "image": "../src/assets/sunsett.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "Bayas",
+        "profile_pic": "../src/assets/story 1.jpg"
+      },
+      "image": "../src/assets/hill.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "Arish",
+        "profile_pic": "../src/assets/story 3.jpg"
+      },
+      "image": "../src/assets/coding.webp"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "Imthi",
+        "profile_pic": "../src/assets/story 2.png"
+      },
+      "image": "../src/assets/sunsett.jpg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "Lukman",
+        "profile_pic": "../src/assets/story 1.jpg"
+      },
+      "image": "../src/assets/hill.jpg"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "Ali",
+        "profile_pic": "../src/assets/story 3.jpg"
+      },
+      "image": "../src/assets/coding.webp"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "Asjath",
+        "profile_pic": "../src/assets/story 2.png"
+      },
+      "image": "../src/assets/sunsett.jpg"
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 110,
+        "username": "Mushamil",
+        "profile_pic": "../src/assets/story 1.jpg"
+      },
+      "image": "../src/assets/hill.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "201",
+      "username": "Alex_pandian",
+      "profile_pic": "../src/assets/profile 1.jpg"
+    },
+    {
+      "id": "202",
+      "username": "Kuruvi",
+      "profile_pic": "../src/assets/profile 2.jpg"
+    },
+    {
+      "id": "203",
+      "username": "velu",
+      "profile_pic": "../src/assets/profile 3.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
